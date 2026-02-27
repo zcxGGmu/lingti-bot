@@ -112,7 +112,7 @@ Voice message transcription (optional):
   - VOICE_STT_API_KEY: API key for cloud STT provider
 
 Required environment variables or flags:
-  - AI_PROVIDER: AI provider (claude, deepseek, kimi, qwen) default: claude
+  - AI_PROVIDER: AI provider (claude, deepseek, kimi, qwen, openai, codex) default: claude
   - AI_API_KEY: API Key for the AI provider
   - AI_BASE_URL: Custom API base URL (optional)
   - AI_MODEL: Model name (optional)`,
@@ -168,7 +168,7 @@ func init() {
 	routerCmd.Flags().StringVar(&whatsappPhoneID, "whatsapp-phone-id", "", "WhatsApp Phone Number ID (or WHATSAPP_PHONE_NUMBER_ID env)")
 	routerCmd.Flags().StringVar(&whatsappAccessToken, "whatsapp-access-token", "", "WhatsApp Access Token (or WHATSAPP_ACCESS_TOKEN env)")
 	routerCmd.Flags().StringVar(&whatsappVerifyToken, "whatsapp-verify-token", "", "WhatsApp Verify Token (or WHATSAPP_VERIFY_TOKEN env)")
-	routerCmd.Flags().StringVar(&aiProvider, "provider", "", "AI provider: claude, deepseek, kimi, qwen (or AI_PROVIDER env)")
+	routerCmd.Flags().StringVar(&aiProvider, "provider", "", "AI provider: claude, deepseek, kimi, qwen, openai, codex (or AI_PROVIDER env)")
 	routerCmd.Flags().StringVar(&aiAPIKey, "api-key", "", "AI API Key (or AI_API_KEY env)")
 	routerCmd.Flags().StringVar(&aiBaseURL, "base-url", "", "Custom API base URL (or AI_BASE_URL env)")
 	routerCmd.Flags().StringVar(&aiModel, "model", "", "Model name (or AI_MODEL env)")

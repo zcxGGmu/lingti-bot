@@ -20,7 +20,7 @@
 - 🛠️ **75+ MCP 工具** — 覆盖文件、Shell、系统、网络、日历、Git、GitHub 等全场景
 - 🌏 **中国平台原生支持** — 钉钉、飞书、企业微信、微信公众号开箱即用
 - 🔌 **嵌入式友好** — 可编译到 ARM/MIPS，轻松部署到树莓派、路由器、NAS
-- 🧠 **多 AI 后端** — 集成 Claude、DeepSeek、Kimi、MiniMax、Gemini 等 [16 种 AI 服务](AI-PROVIDERS.md)，按需切换，支持[按平台/频道指定不同模型](#per-channel-model)
+- 🧠 **多 AI 后端** — 集成 Claude、DeepSeek、Kimi、MiniMax、Gemini、Codex 等 [17 种 AI 服务](AI-PROVIDERS.md)，按需切换，支持[按平台/频道指定不同模型](#per-channel-model)
 - 🔬 **Claude 深度思考** — 原生支持 Claude Extended Thinking API，`/think high` 即可启用真正的链式推理
 - 🐳 **Docker 部署** — 提供 Dockerfile 和 docker-compose.yml，一键容器化部署
 - 🩺 **健康诊断** — `lingti-bot doctor` 一键检查配置、连接、依赖，快速定位问题
@@ -363,7 +363,7 @@ make build
 |------|------|
 | **上下文记忆** | 每个用户独立的对话上下文，最近 50 条消息 |
 | **自动过期** | 对话 60 分钟无活动后自动清除 |
-| **多 AI 后端** | [16 种 AI 服务](AI-PROVIDERS.md)按需切换 |
+| **多 AI 后端** | [17 种 AI 服务](AI-PROVIDERS.md)按需切换 |
 | **对话管理** | `/new`、`/reset`、`新对话` 命令重置对话 |
 
 ### 健康诊断 — 一键排查配置问题
@@ -773,7 +773,7 @@ export FEISHU_APP_SECRET="..."
 
 ### 多 AI 后端
 
-支持 **16 种 AI 服务**，涵盖国内外主流大模型平台，按需切换：
+支持 **17 种 AI 服务**，涵盖国内外主流大模型平台，按需切换：
 
 | # | Provider | 名称 | 默认模型 |
 |---|----------|------|----------|
@@ -785,14 +785,15 @@ export FEISHU_APP_SECRET="..."
 | 6 | `doubao` | 豆包 (ByteDance) | `doubao-pro-32k` |
 | 7 | `zhipu` | 智谱 GLM | `glm-4-flash` |
 | 8 | `openai` | OpenAI (GPT) | `gpt-4o` |
-| 9 | `gemini` | Gemini (Google) | `gemini-2.0-flash` |
-| 10 | `yi` | 零一万物 (Yi) | `yi-large` |
-| 11 | `stepfun` | 阶跃星辰 (StepFun) | `step-2-16k` |
-| 12 | `baichuan` | 百川智能 (Baichuan) | `Baichuan4` |
-| 13 | `spark` | 讯飞星火 (iFlytek) | `generalv3.5` |
-| 14 | `siliconflow` | 硅基流动 (aggregator) | `Qwen/Qwen2.5-72B-Instruct` |
-| 15 | `grok` | Grok (xAI) | `grok-2-latest` |
-| 16 | `ollama` | Ollama (本地) | `llama3.2` |
+| 9 | `codex` | OpenAI Codex | `gpt-5.1-codex-mini` |
+| 10 | `gemini` | Gemini (Google) | `gemini-2.0-flash` |
+| 11 | `yi` | 零一万物 (Yi) | `yi-large` |
+| 12 | `stepfun` | 阶跃星辰 (StepFun) | `step-2-16k` |
+| 13 | `baichuan` | 百川智能 (Baichuan) | `Baichuan4` |
+| 14 | `spark` | 讯飞星火 (iFlytek) | `generalv3.5` |
+| 15 | `siliconflow` | 硅基流动 (aggregator) | `Qwen/Qwen2.5-72B-Instruct` |
+| 16 | `grok` | Grok (xAI) | `grok-2-latest` |
+| 17 | `ollama` | Ollama (本地) | `llama3.2` |
 
 > 完整列表（含 API Key 获取链接、别名）：[AI 服务列表](AI-PROVIDERS.md)
 
@@ -807,7 +808,7 @@ lingti-bot relay --provider openai --api-key "sk-xxx" --model "gpt-4o-mini"
 ### 详细文档
 
 - [配置优先级](CONFIGURATION.md) - 命令行参数 > 环境变量 > 配置文件的解析机制
-- [AI 服务列表](AI-PROVIDERS.md) - 16 种 AI 服务详情、API Key 获取、别名
+- [AI 服务列表](AI-PROVIDERS.md) - 17 种 AI 服务详情、API Key 获取、别名
 - [聊天平台列表](docs/chat-platforms.md) - 19 种聊天平台详情、配置参数、环境变量
 - [命令行参考](docs/cli-reference.md) - 完整的命令行使用文档
 - [Skills 指南](docs/skills.md) - Skills 系统详解：创建、发现、配置
@@ -1489,7 +1490,6 @@ MIT License
 **AI 集成：**
 
 - Claude Code CLI 配置，支持项目感知的 CLAUDE.md 文件
-- Codex CLI 配置，支持项目感知的 AGENTS.md 文件
 - 自定义状态栏显示 Token 用量
 - 预配置 LSP 插件（Python basedpyright、Go gopls）
 

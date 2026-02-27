@@ -109,7 +109,7 @@ Config saved to:
 func init() {
 	rootCmd.AddCommand(onboardCmd)
 
-	onboardCmd.Flags().StringVar(&onboardProvider, "provider", "", "AI provider: deepseek, qwen, claude, kimi, minimax, doubao, zhipu, openai, gemini, yi, stepfun, baichuan, spark, siliconflow, grok")
+	onboardCmd.Flags().StringVar(&onboardProvider, "provider", "", "AI provider: deepseek, qwen, claude, kimi, minimax, doubao, zhipu, openai, codex, gemini, yi, stepfun, baichuan, spark, siliconflow, grok")
 	onboardCmd.Flags().StringVar(&onboardAPIKey, "api-key", "", "AI API key")
 	onboardCmd.Flags().StringVar(&onboardBaseURL, "base-url", "", "Custom API base URL")
 	onboardCmd.Flags().StringVar(&onboardModel, "model", "", "Model name")
@@ -522,6 +522,7 @@ var providers = []providerInfo{
 	{"doubao", "doubao       (ByteDance/豆包)", "https://console.volcengine.com/ark", "doubao-pro-32k"},
 	{"zhipu", "zhipu        (GLM/智谱)", "https://open.bigmodel.cn/", "glm-4-flash"},
 	{"openai", "openai       (GPT)", "https://platform.openai.com/api-keys", "gpt-4o"},
+	{"codex", "codex        (OpenAI Codex)", "https://platform.openai.com/api-keys", "gpt-5.1-codex-mini"},
 	{"gemini", "gemini       (Google)", "https://aistudio.google.com/apikey", "gemini-2.0-flash"},
 	{"yi", "yi           (Lingyiwanwu/零一)", "https://platform.lingyiwanwu.com/", "yi-large"},
 	{"stepfun", "stepfun      (StepFun/阶跃)", "https://platform.stepfun.com/", "step-2-16k"},

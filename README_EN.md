@@ -19,7 +19,7 @@ English | [中文](./README.md)
 - 🛠️ **75+ MCP Tools** — Covers files, Shell, system, network, calendar, Git, GitHub, and more
 - 🌏 **China Platform Native** — DingTalk, Feishu, WeCom, WeChat Official Account ready out-of-box
 - 🔌 **Embedded Friendly** — Compile to ARM/MIPS, easy deployment to Raspberry Pi, routers, NAS
-- 🧠 **Multi-AI Backend** — [16 AI providers](AI-PROVIDERS.md) including Claude, DeepSeek, Kimi, MiniMax, Gemini, OpenAI, with per-platform/channel model overrides
+- 🧠 **Multi-AI Backend** — [17 AI providers](AI-PROVIDERS.md) including Claude, DeepSeek, Kimi, MiniMax, Gemini, OpenAI, Codex, with per-platform/channel model overrides
 - 🔬 **Claude Extended Thinking** — Native Anthropic Thinking API support, real chain-of-thought reasoning via `/think high`
 - 🐳 **Docker Support** — Multi-stage Dockerfile and docker-compose.yml for containerized deployment
 - 🩺 **Health Diagnostics** — `lingti-bot doctor` checks config, connectivity, dependencies in one command
@@ -284,7 +284,7 @@ See [Skills Guide](docs/skills.md) for full documentation.
 
 ### Multi-AI Backend
 
-Supports **15 AI providers** covering mainstream LLM platforms globally:
+Supports **17 AI providers** covering mainstream LLM platforms globally:
 
 | # | Provider | Name | Default Model |
 |---|----------|------|---------------|
@@ -296,13 +296,15 @@ Supports **15 AI providers** covering mainstream LLM platforms globally:
 | 6 | `doubao` | Doubao / 豆包 (ByteDance) | `doubao-pro-32k` |
 | 7 | `zhipu` | Zhipu GLM / 智谱 | `glm-4-flash` |
 | 8 | `openai` | OpenAI (GPT) | `gpt-4o` |
-| 9 | `gemini` | Gemini (Google) | `gemini-2.0-flash` |
-| 10 | `yi` | Yi / 零一万物 | `yi-large` |
-| 11 | `stepfun` | StepFun / 阶跃星辰 | `step-2-16k` |
-| 12 | `baichuan` | Baichuan / 百川智能 | `Baichuan4` |
-| 13 | `spark` | Spark / 讯飞星火 (iFlytek) | `generalv3.5` |
-| 14 | `siliconflow` | SiliconFlow / 硅基流动 (aggregator) | `Qwen/Qwen2.5-72B-Instruct` |
-| 15 | `grok` | Grok (xAI) | `grok-2-latest` |
+| 9 | `codex` | OpenAI Codex | `gpt-5.1-codex-mini` |
+| 10 | `gemini` | Gemini (Google) | `gemini-2.0-flash` |
+| 11 | `yi` | Yi / 零一万物 | `yi-large` |
+| 12 | `stepfun` | StepFun / 阶跃星辰 | `step-2-16k` |
+| 13 | `baichuan` | Baichuan / 百川智能 | `Baichuan4` |
+| 14 | `spark` | Spark / 讯飞星火 (iFlytek) | `generalv3.5` |
+| 15 | `siliconflow` | SiliconFlow / 硅基流动 (aggregator) | `Qwen/Qwen2.5-72B-Instruct` |
+| 16 | `grok` | Grok (xAI) | `grok-2-latest` |
+| 17 | `ollama` | Ollama (local) | `llama3.2` |
 
 > Full list with API key links and aliases: [AI Providers](AI-PROVIDERS.md)
 
@@ -316,7 +318,7 @@ lingti-bot relay --provider openai --api-key "sk-xxx" --model "gpt-4o-mini"
 
 ## Documentation
 
-- [AI Providers](AI-PROVIDERS.md) - 15 supported AI providers with API key links and aliases
+- [AI Providers](AI-PROVIDERS.md) - 17 supported AI providers with API key links and aliases
 - [Chat Platforms](docs/chat-platforms.md) - 19 supported chat platforms with config details and env vars
 - [CLI Reference](docs/cli-reference.md) - Complete CLI documentation
 - [Skills Guide](docs/skills.md) - Modular capability packs: create, discover, manage skills

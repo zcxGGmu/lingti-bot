@@ -1,8 +1,8 @@
 # Supported AI Providers / 支持的 AI 服务
 
-lingti-bot 支持 **16 种 AI 服务**，涵盖国内外主流大模型平台及本地模型，按需切换。所有 provider 均通过 `--provider` 参数指定，也可在 `lingti-bot onboard` 交互式向导中选择。
+lingti-bot 支持 **17 种 AI 服务**，涵盖国内外主流大模型平台及本地模型，按需切换。所有 provider 均通过 `--provider` 参数指定，也可在 `lingti-bot onboard` 交互式向导中选择。
 
-lingti-bot supports **16 AI providers** covering mainstream LLM platforms globally plus local models. Select via `--provider` flag or the `lingti-bot onboard` interactive wizard.
+lingti-bot supports **17 AI providers** covering mainstream LLM platforms globally plus local models. Select via `--provider` flag or the `lingti-bot onboard` interactive wizard.
 
 ## Provider List / 服务列表
 
@@ -18,14 +18,15 @@ lingti-bot supports **16 AI providers** covering mainstream LLM platforms global
 | 6 | `doubao` | Doubao / 豆包 (ByteDance) | `doubao-pro-32k` | `https://ark.cn-beijing.volces.com/api/v3` | [console.volcengine.com/ark](https://console.volcengine.com/ark) |
 | 7 | `zhipu` | Zhipu / 智谱 GLM | `glm-4-flash` | `https://open.bigmodel.cn/api/paas/v4` | [open.bigmodel.cn](https://open.bigmodel.cn/) |
 | 8 | `openai` | OpenAI (GPT) | `gpt-4o` | `https://api.openai.com/v1` | [platform.openai.com](https://platform.openai.com/api-keys) |
-| 9 | `gemini` | Gemini (Google) | `gemini-2.0-flash` | `https://generativelanguage.googleapis.com/v1beta/openai` | [aistudio.google.com](https://aistudio.google.com/apikey) |
-| 10 | `yi` | Yi / 零一万物 (Lingyiwanwu) | `yi-large` | `https://api.lingyiwanwu.com/v1` | [platform.lingyiwanwu.com](https://platform.lingyiwanwu.com/) |
-| 11 | `stepfun` | StepFun / 阶跃星辰 | `step-2-16k` | `https://api.stepfun.com/v1` | [platform.stepfun.com](https://platform.stepfun.com/) |
-| 12 | `baichuan` | Baichuan / 百川智能 | `Baichuan4` | `https://api.baichuan-ai.com/v1` | [platform.baichuan-ai.com](https://platform.baichuan-ai.com/) |
-| 13 | `spark` | Spark / 讯飞星火 (iFlytek) | `generalv3.5` | `https://spark-api-open.xf-yun.com/v1` | [console.xfyun.cn](https://console.xfyun.cn/) |
-| 14 | `siliconflow` | SiliconFlow / 硅基流动 (aggregator) | `Qwen/Qwen2.5-72B-Instruct` | `https://api.siliconflow.cn/v1` | [cloud.siliconflow.cn](https://cloud.siliconflow.cn/) |
-| 15 | `grok` | Grok (xAI) | `grok-2-latest` | `https://api.x.ai/v1` | [console.x.ai](https://console.x.ai/) |
-| 16 | `ollama` | Ollama (local / 本地) | `llama3.2` | `http://localhost:11434/v1` | No API key needed / 无需密钥 |
+| 9 | `codex` | OpenAI Codex | `gpt-5.1-codex-mini` | `https://api.openai.com/v1` | [platform.openai.com](https://platform.openai.com/api-keys) |
+| 10 | `gemini` | Gemini (Google) | `gemini-2.0-flash` | `https://generativelanguage.googleapis.com/v1beta/openai` | [aistudio.google.com](https://aistudio.google.com/apikey) |
+| 11 | `yi` | Yi / 零一万物 (Lingyiwanwu) | `yi-large` | `https://api.lingyiwanwu.com/v1` | [platform.lingyiwanwu.com](https://platform.lingyiwanwu.com/) |
+| 12 | `stepfun` | StepFun / 阶跃星辰 | `step-2-16k` | `https://api.stepfun.com/v1` | [platform.stepfun.com](https://platform.stepfun.com/) |
+| 13 | `baichuan` | Baichuan / 百川智能 | `Baichuan4` | `https://api.baichuan-ai.com/v1` | [platform.baichuan-ai.com](https://platform.baichuan-ai.com/) |
+| 14 | `spark` | Spark / 讯飞星火 (iFlytek) | `generalv3.5` | `https://spark-api-open.xf-yun.com/v1` | [console.xfyun.cn](https://console.xfyun.cn/) |
+| 15 | `siliconflow` | SiliconFlow / 硅基流动 (aggregator) | `Qwen/Qwen2.5-72B-Instruct` | `https://api.siliconflow.cn/v1` | [cloud.siliconflow.cn](https://cloud.siliconflow.cn/) |
+| 16 | `grok` | Grok (xAI) | `grok-2-latest` | `https://api.x.ai/v1` | [console.x.ai](https://console.x.ai/) |
+| 17 | `ollama` | Ollama (local / 本地) | `llama3.2` | `http://localhost:11434/v1` | No API key needed / 无需密钥 |
 
 ## Aliases / 别名
 
@@ -37,6 +38,7 @@ lingti-bot supports **16 AI providers** covering mainstream LLM platforms global
 | `moonshot` | `kimi` |
 | `qianwen`, `tongyi` | `qwen` |
 | `gpt`, `chatgpt` | `openai` |
+| `openai-codex` | `codex` |
 | `glm`, `chatglm` | `zhipu` |
 | `google` | `gemini` |
 | `lingyiwanwu`, `wanwu` | `yi` |

@@ -8,7 +8,7 @@ import (
 )
 
 func TestCreateProvider_ValidProviders(t *testing.T) {
-	providers := []string{"claude", "deepseek", "kimi", "moonshot", "qwen", "qianwen", "tongyi", "openai", "zhipu", "gemini"}
+	providers := []string{"claude", "deepseek", "kimi", "moonshot", "qwen", "qianwen", "tongyi", "openai", "codex", "zhipu", "gemini"}
 	for _, p := range providers {
 		_, err := createProvider(Config{Provider: p, APIKey: "test-key"})
 		if err != nil {
@@ -18,7 +18,7 @@ func TestCreateProvider_ValidProviders(t *testing.T) {
 }
 
 func TestCreateProvider_Aliases(t *testing.T) {
-	aliases := []string{"glm", "gpt", "chatgpt", "google", "xai"}
+	aliases := []string{"glm", "gpt", "chatgpt", "google", "xai", "openai-codex"}
 	for _, alias := range aliases {
 		_, err := createProvider(Config{Provider: alias, APIKey: "test-key"})
 		if err != nil {

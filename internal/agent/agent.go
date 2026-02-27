@@ -85,6 +85,7 @@ var openaiCompatProviders = map[string]struct {
 	"doubao":     {"https://ark.cn-beijing.volces.com/api/v3", "doubao-pro-32k"},
 	"zhipu":      {"https://open.bigmodel.cn/api/paas/v4", "glm-4-flash"},
 	"openai":     {"https://api.openai.com/v1", "gpt-4o"},
+	"codex":      {"https://api.openai.com/v1", "gpt-5.1-codex-mini"},
 	"gemini":     {"https://generativelanguage.googleapis.com/v1beta/openai", "gemini-2.0-flash"},
 	"yi":         {"https://api.lingyiwanwu.com/v1", "yi-large"},
 	"stepfun":    {"https://api.stepfun.com/v1", "step-2-16k"},
@@ -102,6 +103,7 @@ var openaiCompatAliases = map[string]string{
 	"chatglm":      "zhipu",
 	"gpt":          "openai",
 	"chatgpt":      "openai",
+	"openai-codex": "codex",
 	"lingyiwanwu":  "yi",
 	"wanwu":        "yi",
 	"google":       "gemini",
@@ -159,7 +161,7 @@ func createProvider(cfg Config) (Provider, error) {
 				DefaultModel: defaults.model,
 			})
 		}
-		return nil, fmt.Errorf("unknown provider: %s (supported: claude, deepseek, kimi, qwen, minimax, doubao, zhipu, openai, gemini, yi, stepfun, siliconflow, grok, baichuan, spark, hunyuan, ollama)", cfg.Provider)
+		return nil, fmt.Errorf("unknown provider: %s (supported: claude, deepseek, kimi, qwen, minimax, doubao, zhipu, openai, codex, gemini, yi, stepfun, siliconflow, grok, baichuan, spark, hunyuan, ollama)", cfg.Provider)
 	}
 }
 

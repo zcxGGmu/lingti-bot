@@ -150,7 +150,7 @@ lingti-bot router [flags]
 
 | Flag | Env Var | Default | Description |
 |------|---------|---------|-------------|
-| `--provider` | `AI_PROVIDER` | `claude` | AI provider: claude, deepseek, kimi |
+| `--provider` | `AI_PROVIDER` | `claude` | AI provider: claude, deepseek, kimi, qwen, openai, codex |
 | `--api-key` | `AI_API_KEY` | | AI API key (required) |
 | `--base-url` | `AI_BASE_URL` | | Custom AI API base URL |
 | `--model` | `AI_MODEL` | auto | Model name |
@@ -221,7 +221,7 @@ lingti-bot gateway [flags]
 | `--addr` | `GATEWAY_ADDR` | `:18789` | Gateway listen address |
 | `--auth-token` | `GATEWAY_AUTH_TOKEN` | | Single authentication token |
 | `--auth-tokens` | `GATEWAY_AUTH_TOKENS` | | Comma-separated list of tokens (multiple admins) |
-| `--provider` | `AI_PROVIDER` | `claude` | AI provider: claude, deepseek, kimi |
+| `--provider` | `AI_PROVIDER` | `claude` | AI provider: claude, deepseek, kimi, qwen, openai, codex |
 | `--api-key` | `AI_API_KEY` | | AI API key (required) |
 | `--base-url` | `AI_BASE_URL` | | Custom AI API base URL |
 | `--model` | `AI_MODEL` | auto | Model name |
@@ -299,7 +299,7 @@ lingti-bot relay [flags]
 |------|---------|---------|-------------|
 | `--platform` | `RELAY_PLATFORM` | | Platform: feishu, slack, wechat, wecom (required) |
 | `--user-id` | `RELAY_USER_ID` | | Your user ID from /whoami (required, except wecom) |
-| `--provider` | `AI_PROVIDER` | `claude` | AI provider: claude, deepseek, kimi |
+| `--provider` | `AI_PROVIDER` | `claude` | AI provider: claude, deepseek, kimi, qwen, openai, codex |
 | `--api-key` | `AI_API_KEY` | | AI API key (required) |
 | `--server` | `RELAY_SERVER_URL` | wss://bot.lingti.com/ws | WebSocket server URL |
 
@@ -350,7 +350,7 @@ lingti-bot voice [flags]
 | `--provider` | `VOICE_PROVIDER` | `system` | Voice provider: system, openai |
 | `--voice-api-key` | `VOICE_API_KEY` | | Voice API key (for openai provider) |
 | `--voice-name` | | | Voice name for TTS |
-| `--ai-provider` | `AI_PROVIDER` | `claude` | AI provider: claude, deepseek, kimi |
+| `--ai-provider` | `AI_PROVIDER` | `claude` | AI provider: claude, deepseek, kimi, qwen, openai, codex |
 | `--api-key` | `AI_API_KEY` | | AI API key (required) |
 | `--base-url` | `AI_BASE_URL` | | Custom AI API base URL |
 | `--model` | `AI_MODEL` | auto | Model name |
@@ -429,7 +429,7 @@ lingti-bot talk [flags]
 | `--continuous` | | `false` | Keep listening after each response |
 | `--brief` | | `true` | Brief voice mode: print full text, speak only "已完成" |
 | `--voice` | | | Default voice name for TTS |
-| `--provider` | `AI_PROVIDER` | `claude` | AI provider: claude, deepseek, kimi |
+| `--provider` | `AI_PROVIDER` | `claude` | AI provider: claude, deepseek, kimi, qwen, openai, codex |
 | `--api-key` | `AI_API_KEY` | | AI API key (required) |
 | `--base-url` | `AI_BASE_URL` | | Custom AI API base URL |
 | `--model` | `AI_MODEL` | auto | Model name |
@@ -540,7 +540,7 @@ lingti-bot version
 
 | Variable | Description | Example |
 |----------|-------------|---------|
-| `AI_PROVIDER` | AI provider name | `claude`, `deepseek`, `kimi` |
+| `AI_PROVIDER` | AI provider name | `claude`, `deepseek`, `kimi`, `qwen`, `openai`, `codex` |
 | `AI_API_KEY` | API key for AI provider | `sk-ant-xxx` |
 | `AI_BASE_URL` | Custom API base URL | `https://api.anthropic.com` |
 | `AI_MODEL` | Model name | `claude-sonnet-4-20250514` |

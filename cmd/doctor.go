@@ -242,7 +242,7 @@ func checkAIConnectivity(provider, apiKey, baseURL string) (bool, string) {
 		if baseURL != "" {
 			url = strings.TrimRight(baseURL, "/") + "/models"
 		}
-	case "openai":
+	case "openai", "codex":
 		url = "https://api.openai.com/v1/models"
 		if baseURL != "" {
 			url = strings.TrimRight(baseURL, "/") + "/models"
