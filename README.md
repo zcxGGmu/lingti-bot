@@ -1489,6 +1489,7 @@ MIT License
 **AI 集成：**
 
 - Claude Code CLI 配置，支持项目感知的 CLAUDE.md 文件
+- Codex CLI 配置，支持项目感知的 AGENTS.md 文件
 - 自定义状态栏显示 Token 用量
 - 预配置 LSP 插件（Python basedpyright、Go gopls）
 
